@@ -1,0 +1,11 @@
+Camel Case
+
+miNombreDeVariable
+
+Serpent Case
+
+mi_nombre_de_variable
+
+Pascal Case
+
+mi-nombre-variable 

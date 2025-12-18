@@ -1,0 +1,9 @@
+<persona >
+<nombre>Julio</nombre>
+<apellidoPaterno>Julio</apellidoPaterno>
+<apellidoMaterno>Julio</apellidoMaterno>
+<edad>20</edad>
+<hobbies>
+<hobby>Video juegos</hobby>
+</hobbies>
+</persona>

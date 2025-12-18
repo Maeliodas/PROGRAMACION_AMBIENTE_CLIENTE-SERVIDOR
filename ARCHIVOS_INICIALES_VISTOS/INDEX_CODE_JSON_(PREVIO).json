@@ -1,0 +1,14 @@
+{
+    "nombre": "Julio",
+    "apellidoPaterno": "",
+    "apellidoMaterno": "",
+    "edad": 20,
+    "hobby": ["Video juegos","Leer"],
+    "url" : "https://pokeapi.co",
+    "api" : {
+        "lenguaje" : "javascrip",
+        "frameword" : "NodeJS",
+        "frameword2" : "ExpressJS"
+    }
+}
+
